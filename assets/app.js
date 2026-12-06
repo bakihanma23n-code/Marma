@@ -67,6 +67,20 @@ function add(id, q = 1) {
   save(); renderCart();
 }
 
+/* Apparition au défilement */
+document.documentElement.classList.add("js");
+const io = "IntersectionObserver" in window ? new IntersectionObserver(es => { for (const e of es) if (e.isIntersecting) { e.target.classList.add("in"); io.unobserve(e.target); } }, { rootMargin: "0px 0px -8% 0px" }) : null;
+function reveal(root = document) {
+  const els = root.querySelectorAll("main h2, main .lead, .pledge, .card, main .arch, .step, .offer, .founder, .quote, .panel, .contact-list > div");
+  els.forEach((el, i) => {
+    if (el.classList.contains("rv") || el.closest(".hero")) return;
+    el.classList.add("rv");
+    const sib = el.parentElement ? [...el.parentElement.children].indexOf(el) : 0;
+    el.style.setProperty("--d", Math.min(sib, 4) * 0.1 + "s");
+    if (io) io.observe(el); else el.classList.add("in");
+  });
+}
+
 /* Cartes produit */
 function card(p) {
   const pic = p.imgs
@@ -95,6 +109,7 @@ if (shop) {
     shop.innerHTML = keys.filter(k => f === "tout" || f === k).map(k =>
       `<div class="cat-title" id="cat-${k}"><h2>${CATS[k].label}</h2><p>${CATS[k].intro}</p></div><div class="grid">${PRODUCTS.filter(p => p.cat === k).map(card).join("")}</div>`).join("");
     for (const b of filters.children) b.setAttribute("aria-pressed", b.dataset.f === f);
+    reveal(shop);
   };
   filters.addEventListener("click", e => {
     const b = e.target.closest("[data-f]"); if (!b) return;
@@ -231,5 +246,6 @@ for (const f of document.querySelectorAll("form[data-wa]")) {
 }
 
 renderCart();
+reveal();
 document.getElementById("year").textContent = new Date().getFullYear();
 }
