@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&family=Marcellus&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 30 36%27%3E%3Cpath d=%27M3 35V15C3 7.8 8.4 2.5 15 1c6.6 1.5 12 6.8 12 14v20z%27 fill=%27%23C88A55%27/%3E%3C/svg%3E">
+<title>Commande — Marma</title>
+<meta name="robots" content="noindex">
+</head>
+<body>
+<!--active:none-->
+{{HEADER}}
+<main id="main">
+<section class="wrap page-hero" style="padding-bottom:24px"><h1>Finaliser ma commande</h1>
+  <p class="lead">Paiement à la livraison, en espèces. Nous vous appelons pour confirmer avant l'expédition.</p></section>
+<section class="wrap checkout" style="padding-bottom:96px">
+  <form class="panel form" id="checkout" novalidate>
+    <h2 style="font-size:30px">Livraison</h2>
+    <div class="row">
+      <div class="field"><label for="c-name">Nom complet *</label><input id="c-name" autocomplete="name" required><span class="err" id="c-name-err" hidden>Indiquez votre nom.</span></div>
+      <div class="field"><label for="c-phone">Téléphone *</label><input id="c-phone" type="tel" inputmode="tel" autocomplete="tel" placeholder="06 12 34 56 78" required><span class="err" id="c-phone-err" hidden>Numéro marocain attendu, par exemple 06 12 34 56 78.</span></div>
+    </div>
+    <div class="field"><label for="c-city">Ville *</label>
+      <select id="c-city" required><option value="">Choisir…</option><option value="casablanca">Casablanca et Bouskoura</option><option value="rabat">Rabat</option><option value="marrakech">Marrakech</option><option value="tanger">Tanger</option><option value="fes">Fès</option><option value="agadir">Agadir</option><option value="meknes">Meknès</option><option value="oujda">Oujda</option><option value="kenitra">Kénitra</option><option value="tetouan">Tétouan</option><option value="el-jadida">El Jadida</option><option value="autre">Autre ville</option></select>
+      <span class="err" id="c-city-err" hidden>Choisissez une ville.</span></div>
+    <div class="field"><label for="c-address">Adresse complète *</label><input id="c-address" autocomplete="street-address" required><span class="err" id="c-address-err" hidden>Indiquez une adresse de livraison.</span></div>
+    <div class="field"><label for="c-note">Remarque (créneau, message cadeau…)</label><textarea id="c-note"></textarea></div>
+    <div class="pay"><svg viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><rect x="3" y="8" width="26" height="16" rx="2"/><circle cx="16" cy="16" r="3.5"/><path d="M7 12v8M25 12v8"/></svg>
+      <div><strong>Paiement à la livraison</strong><p>Vous réglez en espèces au livreur, à la réception de votre colis.</p></div></div>
+    <button class="btn" id="c-submit" type="submit">Valider ma commande</button>
+    <div class="ok" id="c-done" hidden role="status">
+      <p><strong>Commande n° <span id="c-ref"></span> prête.</strong> Envoyez-la sur WhatsApp pour que nous la recevions ; nous vous rappelons pour confirmer la livraison.</p>
+      <div class="actions"><a class="btn" id="c-wa" href="#">Envoyer ma commande sur WhatsApp</a><button class="btn ghost" id="c-copy" type="button">Copier le récapitulatif</button></div>
+      <textarea id="c-copy-txt" hidden readonly style="width:100%;min-height:200px;margin-top:12px"></textarea>
+    </div>
+  </form>
+  <aside class="panel recap" aria-label="Récapitulatif">
+    <h2 style="font-size:30px">Récapitulatif</h2>
+    <div id="recap-items"></div>
+    <div style="display:grid;gap:8px;margin-top:16px">
+      <div class="sum"><span>Sous-total</span><span class="price" id="r-sub"></span></div>
+      <div class="sum"><span>Livraison</span><span class="price" id="r-ship"></span></div>
+      <div class="sum total"><span>Total</span><span class="price" id="r-total"></span></div>
+      <p class="note" style="margin:4px 0 0">Livraison 30 MAD à Casablanca, 45 MAD ailleurs, offerte dès 500 MAD.</p>
+    </div>
+  </aside>
+</section>
+</main>
+{{FOOTER}}
+</body>
+</html>

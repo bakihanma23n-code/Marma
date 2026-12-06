@@ -1,0 +1,68 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Jost:wght@400;500;600&family=Marcellus&display=swap">
+<link rel="stylesheet" href="assets/style.css">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 30 36%27%3E%3Cpath d=%27M3 35V15C3 7.8 8.4 2.5 15 1c6.6 1.5 12 6.8 12 14v20z%27 fill=%27%23C88A55%27/%3E%3C/svg%3E">
+<title>Espace Pro — Marma</title>
+<meta name="description" content="Hôtels, riads, spas, concept stores et entreprises : commandes en gros, dépôts-ventes et coffrets cadeaux personnalisés Marma.">
+</head>
+<body>
+<!--active:pro-->
+{{HEADER}}
+<main id="main">
+<section class="wrap page-hero split">
+  <div>
+    <h1>Espace Pro</h1>
+    <p class="lead">Vous êtes un hôtel, un riad, un spa ou un concept store ? Marma propose des commandes en gros, des dépôts-ventes et des coffrets cadeaux personnalisés pour vos clients et événements d'entreprise.</p>
+    <div class="actions"><a class="btn" href="#devis">Demander un devis</a><a class="btn ghost" href="https://wa.me/212601865499?text=Bonjour%20Marma%2C%20je%20souhaite%20un%20devis%20professionnel.">Écrire sur WhatsApp</a></div>
+  </div>
+  <div class="arch" style="aspect-ratio:5/4"><img src="images/riad.jpg" alt="Patio d'un riad marocain" loading="lazy"></div>
+</section>
+<div class="zellige" aria-hidden="true"></div>
+
+<section class="band sand"><div class="wrap">
+  <h2 style="margin-bottom:32px">Trois façons de travailler ensemble</h2>
+  <div class="offers">
+    <div class="offer"><h3>Commandes en gros</h3><ul><li>Savons et bougies pour chambres, salles de bain et spas</li><li>Tarifs dégressifs selon les volumes</li><li>Réassort régulier depuis Casablanca</li></ul></div>
+    <div class="offer"><h3>Dépôt-vente</h3><ul><li>Pour boutiques d'hôtel, riads et concept stores</li><li>Présentoir et sélection adaptés à votre clientèle</li><li>Point de stock et réassort réguliers</li></ul></div>
+    <div class="offer"><h3>Coffrets personnalisés</h3><ul><li>Cadeaux clients, séminaires, mariages et fêtes</li><li>Choix des parfums, carte et message à votre image</li><li>Du petit lot aux grandes quantités</li></ul></div>
+  </div>
+</div></section>
+
+<section class="band" id="devis"><div class="wrap split" style="align-items:start">
+  <div>
+    <h2>Demander un devis</h2>
+    <p class="lead" style="margin-top:16px">Décrivez votre projet : nous revenons vers vous avec une proposition et des échantillons si besoin.</p>
+    <dl class="contact-list" style="margin-top:28px">
+      <div><dt>WhatsApp</dt><dd><a href="https://wa.me/212601865499">+212 6 01 86 54 99</a></dd></div>
+      <div><dt>E-mail</dt><dd><a href="mailto:miminashawati@gmail.com">miminashawati@gmail.com</a></dd></div>
+      <div><dt>Atelier</dt><dd>Bouskoura, Casablanca</dd></div>
+    </dl>
+  </div>
+  <form class="panel form" data-wa="Bonjour Marma, demande de devis professionnel :" novalidate>
+    <div class="row">
+      <div class="field"><label for="p-company">Établissement *</label><input id="p-company" required autocomplete="organization"></div>
+      <div class="field"><label for="p-type">Type</label><select id="p-type"><option>Hôtel</option><option>Riad / maison d'hôtes</option><option>Spa / hammam</option><option>Concept store</option><option>Entreprise / événement</option><option>Autre</option></select></div>
+    </div>
+    <div class="row">
+      <div class="field"><label for="p-name">Votre nom *</label><input id="p-name" required autocomplete="name"></div>
+      <div class="field"><label for="p-phone">Téléphone *</label><input id="p-phone" type="tel" required autocomplete="tel" inputmode="tel"></div>
+    </div>
+    <div class="row">
+      <div class="field"><label for="p-need">Besoin</label><select id="p-need"><option>Commande en gros</option><option>Dépôt-vente</option><option>Coffrets personnalisés</option></select></div>
+      <div class="field"><label for="p-qty">Quantité estimée</label><input id="p-qty" inputmode="numeric"></div>
+    </div>
+    <div class="field"><label for="p-msg">Votre projet</label><textarea id="p-msg"></textarea></div>
+    <button class="btn" type="submit">Préparer ma demande</button>
+    <div class="ok" hidden role="status"><p>Votre demande est prête. Envoyez-la sur WhatsApp, nous vous répondons rapidement.</p><a class="btn" href="#">Envoyer sur WhatsApp</a></div>
+  </form>
+</div></section>
+</main>
+{{FOOTER}}
+</body>
+</html>
