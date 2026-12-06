@@ -288,3 +288,4 @@ h2::after{content:"";display:block;width:48px;height:2px;margin-top:14px;backgro
 .js h2.rv.in::after{transform:none}
 @media(prefers-reduced-motion:reduce){.js .rv,.js .arch.rv,.js .arch.rv img{opacity:1!important;transform:none!important;clip-path:none!important}.js .arch-pair .arch:last-child{transform:translateY(56px)!important}}
 .js .arch.rv.in:hover img{transform:scale(1.04)}
+.arch.solo{aspect-ratio:4/5;max-width:520px;width:100%;margin-inline:auto;box-shadow:0 22px 50px -26px rgba(60,35,15,.5)}
